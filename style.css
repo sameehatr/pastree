@@ -1,0 +1,75 @@
+ body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5e9e2;
+      color: #333;
+    }
+.heading{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 70px;
+}
+.herosection{
+    background-image: url(./images/main.jpg);
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero{
+    text-align: center;
+    padding: 80px 20px;  
+    height: 570px;   
+}
+.hero h1{
+    margin-top: 80px;
+    font-size: 3rem;
+    font-weight: bold;
+    color: rgb(21, 21, 22);
+}
+.hero p{
+    font-size: 1.2rem;
+    color: #0c0c0c;
+}
+.hero .btn{
+    margin-top: 20px;
+    background-color: #d74e7e;
+    color: #fff;
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+.section-title {
+      text-align: center;
+      margin: 60px 0 30px;
+      font-weight: bold;
+      color: #242323;
+      font-family: "Playfair Display", serif;
+}
+.product a{
+    background-color:  #d74e7e;
+    color: white;
+}
+.gift h3{
+    padding-top: 50%;
+    font-family: 'Times New Roman', Times, serif;
+}
+.gift img{
+    padding-top: 100px;
+}
+.gift .btn{
+    margin-top: 20px;
+    background-color: #d74e7e;
+    color: #fff;
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+#carouselExampleAutoplaying{
+    padding-top: 5%;
+    font-size: 20px;
+    margin: 0% 10% 5% 10% ;
+}
+.testih2{
+    font-weight: bold;
+    font-family:"Playfair Display", serif;;
+}
+.footer{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-weight: bold;
+}
